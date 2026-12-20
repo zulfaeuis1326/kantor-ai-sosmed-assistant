@@ -1,0 +1,19 @@
+{
+  "name": "kantor-ai",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/player": "^4.0.0",
+    "@remotion/renderer": "^4.0.550",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "three": "^0.187.0"
+  }
+}
